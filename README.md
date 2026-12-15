@@ -2,7 +2,7 @@
 
 Full-stack developer building fast, modern websites and web apps. Based in Mangalore, India.
 
-[LinkedIn](https://linkedin.com/company/shanuandco) · [Instagram](https://instagram.com/shanuandco_) · [asfanshanu06@gmail.com](mailto:asfanshanu06@gmail.com)
+[LinkedIn](https://linkedin.com/company/shanuandco) · [Instagram](https://instagram.com/asfan_shanu) · [asfanshanu06@gmail.com](mailto:asfanshanu06@gmail.com)
 
 ## Selected work
 
