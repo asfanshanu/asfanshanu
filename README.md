@@ -8,6 +8,7 @@ I design and build websites, web apps and mobile apps, from first sketch to laun
 
 ## What I work with
 
+- **Design:** UI/UX design, Figma, Framer
 - **Frontend:** TypeScript, JavaScript, React, Next.js, Tailwind CSS, GSAP
 - **Mobile:** Flutter, Dart
 - **Backend:** Supabase, PostgreSQL, Node.js
@@ -15,6 +16,6 @@ I design and build websites, web apps and mobile apps, from first sketch to laun
 
 ## Work with me
 
-Need a new website, a redesign or a custom web app? Tell me what you're building, who it's for and when you need it.
+Need a new website, a redesign, or a custom web or mobile app? Tell me what you're building, who it's for and when you need it.
 
 **[Email me about your project](mailto:asfanshanu06@gmail.com)**
