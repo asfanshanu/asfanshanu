@@ -12,4 +12,6 @@ Full-stack developer building fast, modern websites and web apps. Based in Manga
 
 ## Work with me
 
-Have a website or web app in mind? Email [asfanshanu06@gmail.com](mailto:asfanshanu06@gmail.com) with a few lines about what you need.
+Need a new website, a redesign or a custom web app? Tell me what you're building, who it's for and when you need it.
+
+**[Email me about your project](mailto:asfanshanu06@gmail.com)**
