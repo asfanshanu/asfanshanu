@@ -9,6 +9,7 @@ I design and build websites, web apps and mobile apps, from first sketch to laun
 ## What I work with
 
 - **Frontend:** TypeScript, JavaScript, React, Next.js, Tailwind CSS, GSAP
+- **Mobile:** Flutter, Dart
 - **Backend:** Supabase, PostgreSQL, Node.js
 - **Hosting:** Vercel, Netlify
 
