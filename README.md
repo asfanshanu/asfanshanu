@@ -1,6 +1,8 @@
 # Asfan Shanu
 
-Full-stack developer building fast, modern websites and web apps. Based in Mangalore, India.
+**Turning ideas into digital experiences people enjoy using.**
+
+I design and build websites, web apps and mobile apps, from first sketch to launch. Based in Mangalore, India.
 
 [LinkedIn](https://linkedin.com/company/shanuandco) · [Instagram](https://instagram.com/asfan_shanu) · [asfanshanu06@gmail.com](mailto:asfanshanu06@gmail.com)
 
